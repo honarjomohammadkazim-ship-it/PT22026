@@ -1,4 +1,4 @@
-Professional Training - Assignment 4: Gradio app on Hugging Face Spaces (homework 4)
+Professional Training - Homework 4: Gradio app on Hugging Face Spaces
 Student: HONARJO MOHAMMAD KAZIM
 Student ID: 20243120085
 
